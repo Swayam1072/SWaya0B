@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 30px;
+            height: 30px;
+            /* background-color: blue; */
+            background-image: linear-gradient(to right,skyblue,blue,white,black);
+           
+            border-radius: 5px;
+            /* animation-name:spin;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;  */
+                   
+
+        }
+        .box2{
+            animation: linearX 1s linear 1s infinite alternate;
+        }
+        .box1{
+            
+            animation: linearY 1s linear 1s infinite alternate;    
+        }
+        .box1:hover:hover{
+            animation-play-state: paused;
+        }
+
+        @keyframes spin{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes linearY{
+            from{
+                transform:translateY(1px);
+            }
+            to{
+                transform:translateY(100px) ;
+            }
+        }
+        @keyframes linearX{
+            from{
+                transform:translateX(1px)
+            }
+            to{
+                transform:translateX(150px) ;
+            }
+        }
+        
+    </style>
+</head>
+<body><div class="box2">
+    <div class="box1">
+        <div class="box"></div>
+    </div>
+</div>
+    
+    
+</body>
+</html>

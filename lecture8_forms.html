@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <style>
+        .cntr-width{
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container cntr-width">
+        <div class="row bg-primary">
+            <div class="col-md-3">
+                <label class="form-label">
+                    Enter name
+                </label>
+            </div>
+            <div class="col-md-9">
+                <input type="text" name="form-control">
+            </div>
+                
+            
+        </div>
+    </div>
+
+    <div class="container bg-secondary">
+        <form>
+            <div class="mb-3 row">
+                <label
+                    for="inputName"
+                    class="col-4 col-form-label">Name
+                </label>
+
+
+                <div class="col-8">
+                    <input
+                        type="text"
+                        class="form-control"
+                        name="inputName"
+                        id="inputName"
+                        placeholder="Name"
+                    />
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="" class="form-label">Address</label>
+                <textarea class="form-control" name="" id="" rows="1 "></textarea>
+            </div>
+
+            
+            <fieldset class="mb-4 row">
+                <legend
+                    class="col-form-legend col-4"
+                >
+                    Course
+                </legend>
+                <div class="col-8">
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="r1" id="" />
+                    <label class="form-check-label" for=""> java Developer </label>
+                </div>
+                <div class="form-check">
+                    <input
+                        class="form-check-input"
+                        type="radio"
+                        name="r1"
+                        id=""/>
+                    <label class="form-check-label" for="">
+                        python 
+                    </label>
+                </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="r1" id="" />
+                        <label class="form-check-label" for=""> Mern Developer </label>
+                    </div>
+                   
+                </div>
+            </fieldset>
+
+
+            <div class="mb-3 row">
+                <div class="col-md-4 ps-5 ">
+                    <label for="" class="form-label  bg-primary">Email</label>
+                </div>
+               
+                <div class="col-md-8 ">
+                    <input
+                    type="email"
+                    class="form-control col-md-8"
+                    name=""
+                    id=""
+                    aria-describedby="emailHelpId"
+                    placeholder="abc@mail.com">
+                <small id="emailHelpId" class="form-text text-muted"
+                    >Help text</small>
+                </div>
+                
+            </div>
+
+
+            <div class="mb-3">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <label for="" class="form-label">Password</label>
+                </div>
+                <div class="col-md-8">
+                    <input
+                    type="password"
+                    class="form-control"
+                    name=""
+                    id=""
+                    placeholder=""
+                />
+                </div>
+                
+                    
+                   
+                  </div>
+            </div>    
+          
+          
+            
+            
+            <div class="mb-3 row">
+                <div class="offset-sm-4 col-sm-8">
+                    <button type="submit" class="btn btn-primary">
+                        Action
+                    </button>
+                </div>
+            </div>
+            <div class="container row">
+                <div class="col-md-6 bg-dark">
+                    <button
+                type="reset"
+                class="btn btn-primary"
+            >
+                Reset
+            </button>
+                </div>
+                <div class="col-md-6 ps-5 bg-dark" >
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                    >
+                        Submit
+                    </button>
+                    
+                </div>
+        </form>
+    </div>
+
+    <form>
+    <div class="container bg-success">
+
+    <div class="mb-3">
+        <label for="" class="form-label">Name</label>
+        <input
+            type="text"
+            name=""
+            id=""
+            class="form-control"
+            placeholder=""
+            aria-describedby="helpId"
+        />
+        <small id="helpId" class="text-muted">Help text</small>
+    </div>
+    <div class="form-check">
+        <input class="form-check-input" type="checkbox" value="" id="" />
+        <label class="form-check-label" for=""> Default checkbox </label>
+    </div>
+    <div class="form-check">
+        <input
+            class="form-check-input"
+            type="checkbox"
+            value=""
+            id=""
+            checked
+        />
+        <label class="form-check-label" for=""> Checked checkbox </label>
+    </div>
+    <div class="form-check mt-5">
+        <input class="form-check-input" type="radio" name="" id="" />
+        <label class="form-check-label" for=""> Default radio </label>
+    </div>
+    <div class="form-check">
+        <input
+            class="form-check-input"
+            type="radio"
+            name=""
+            id=""
+            checked
+            disabled
+        />
+        <label class="form-check-label" for="">
+            Default checked radio
+        </label>
+    </div>
+
+    <div class="container row">
+        <div class="col-md-6 bg-dark">
+            <button
+        type="reset"
+        class="btn btn-primary"
+    >
+        Reset
+    </button>
+        </div>
+        <div class="col-md-6 ps-5 bg-dark">
+            <button
+                type="submit"
+                class="btn btn-primary"
+            >
+                Submit
+            </button>
+            
+        </div>
+    </div>
+    
+    
+    
+    
+</div>
+
+</form>
+    
+    
+    
+</body>
+</html>
